@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AdvanceShippingNotice asn_id="ASN-2026-101" supplier="BioSynth Pharma">
+    <ShipmentHeader dispatch_date="2026-12-12" />
+    <Items>
+        <Item>
+            <drug_code>DRG-01</drug_code>
+            <batch_no>BCH-ONC-101</batch_no>
+            <shipped_vials>100</shipped_vials>
+            <unit_cost_usd>950.00</unit_cost_usd>
+        </Item>
+        <Item>
+            <drug_code>DRG-02</drug_code>
+            <batch_no>BCH-IMM-204</batch_no>
+            <shipped_vials>50</shipped_vials>
+            <unit_cost_usd>680.00</unit_cost_usd>
+        </Item>
+        <Item>
+            <drug_code>DRG-04</drug_code>
+            <batch_no>BCH-NEU-309</batch_no>
+            <shipped_vials>80</shipped_vials>
+            <unit_cost_usd>420.00</unit_cost_usd>
+        </Item>
+    </Items>
+</AdvanceShippingNotice>
