@@ -1,0 +1,32 @@
+[
+  {
+    "shipment_id": "SHP-901",
+    "carrier": {
+      "name": "BioExpress Cold",
+      "mode": "Refrigerated Air"
+    },
+    "route": {
+      "origin_hub": "Chennai Central Depot",
+      "destination_site": "SITE-CHN-01"
+    },
+    "readings": [
+      {"timestamp": "2026-12-10 08:00:00", "temp_celsius": 4.5},
+      {"timestamp": "2026-12-10 14:00:00", "temp_celsius": 9.4}
+    ]
+  },
+  {
+    "shipment_id": "SHP-902",
+    "carrier": {
+      "name": "CryoMed Logistics",
+      "mode": "Insulated Van"
+    },
+    "route": {
+      "origin_hub": "Bengaluru Cold Hub",
+      "destination_site": "SITE-BLR-02"
+    },
+    "readings": [
+      {"timestamp": "2026-12-11 09:30:00", "temp_celsius": 1.2},
+      {"timestamp": "2026-12-11 15:30:00", "temp_celsius": 5.1}
+    ]
+  }
+]
